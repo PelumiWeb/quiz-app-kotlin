@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.QuestionsActivity"
+    tools:ignore="NamespaceTypo">
+
+    <androidx.appcompat.widget.LinearLayoutCompat
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="top|center"
+        android:padding="16dp"
+        >
+        <TextView
+            android:id="@+id/question_text_view"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="25sp"
+            android:textStyle="normal"
+            tools:text="What country does this flag belong to."
+            android:gravity="center"
+            >
+
+
+        </TextView>
+        <ImageView
+            android:id="@+id/image_flag"
+            android:layout_marginTop="15dp"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:contentDescription="@string/image_flag"
+            tools:src="@drawable/nigeria"
+            >
+
+        </ImageView>
+        
+        <androidx.appcompat.widget.LinearLayoutCompat
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="horizontal"
+            android:weightSum="10"
+
+
+            >
+            <ProgressBar
+                android:id="@+id/progressBar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="9"
+                android:layout_marginTop="10dp"
+                android:max="10"
+                android:minHeight="50dp"
+                android:indeterminate="false"
+                android:progress="9"
+                tools:progress="9"
+
+
+                style="?android:attr/progressBarStyleHorizontal"/>
+
+<TextView
+    android:id="@+id/text_view_progress"
+    android:layout_width="0dp"
+    android:layout_height="wrap_content"
+
+    android:text="0/10"
+    android:textSize="15sp"
+    android:layout_weight="1"
+    android:layout_gravity="center_vertical"
+    android:layout_marginLeft="10dp"
+    />
+
+        </androidx.appcompat.widget.LinearLayoutCompat>
+        
+        <TextView
+            android:id="@+id/text_view_option_one"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:textSize="24sp"
+            android:textStyle="normal"
+            android:textColor="@android:color/darker_gray"
+            tools:text="Option 1"
+            android:gravity="center"
+            android:background="@drawable/default_border_bg"
+            android:minHeight="50dp"
+
+            />
+        <TextView
+            android:id="@+id/text_view_option_two"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:textSize="24sp"
+            android:textStyle="normal"
+            android:textColor="@android:color/darker_gray"
+            tools:text="Option 2"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_border_bg"
+
+            android:minHeight="50dp"
+
+            />
+        <TextView
+            android:id="@+id/text_view_option_three"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:textSize="24sp"
+            android:textStyle="normal"
+            android:textColor="@android:color/darker_gray"
+            tools:text="Option 3"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_border_bg"
+            android:minHeight="50dp"
+
+
+            />
+        <TextView
+            android:id="@+id/text_view_option_four"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:textSize="24sp"
+            android:textStyle="normal"
+            android:textColor="@android:color/darker_gray"
+            tools:text="Option 4"
+            android:gravity="center"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/default_border_bg"
+            android:minHeight="50dp"
+
+            />
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/button_checked"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+
+            android:text="@string/checked"
+            android:textColor="@color/white"
+            android:layout_marginTop="10dp"
+            android:background="@color/endColor"
+            android:minHeight="50dp"
+
+            />
+
+    </androidx.appcompat.widget.LinearLayoutCompat>
+
+</androidx.core.widget.NestedScrollView>
